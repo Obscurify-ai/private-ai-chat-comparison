@@ -62,7 +62,7 @@ Venice remains the strongest of the services compared here when it comes to imag
 | [PPQ.ai](https://ppq.ai) | Yes, from a prepaid balance | Optional (a credit ID; add a passkey, email, Google or GitHub login to get back in) | BTC, Lightning, LTC, L-BTC, stablecoins | Yes | Yes | Not logged when processing; chats synced with an email or social login are readable by PPQ.ai; enclave proxy | Not stated | Yes / Yes / Yes | Pay-per-use |
 | [Duck.ai](https://duck.ai) | Yes (free models, daily limit) | No account (random subscription ID) | Not stated | Not stated | No | Not stored by default; optional Sync & Backup is end-to-end encrypted | Not stated | Yes / Yes / No | Plus $9.99/mo (bundle) |
 | [Proton Lumo](https://proton.me/lumo) | Yes, guest | Proton account (may ask CAPTCHA, email or phone check) | BTC | Not stated | No | No logs; history zero-access encrypted | Proton onion site | No / No / No | Plus $12.99/mo ($9.99 yearly) |
-| [Brave Leo](https://brave.com/leo/) | Yes, in Brave browser | Premium account, only to verify access (unlinkable tokens) | Not stated | Not stated | No | Not stored on Brave's servers | Use in Brave Tor windows | No / Yes / No | Premium $14.99/mo |
+| [Brave Leo](https://brave.com/leo/) | Yes, in Brave browser | Premium account, only to verify access (unlinkable tokens) | Not stated | Not stated | No | Not stored on Brave's servers | Use in Brave Tor windows | Not stated / Yes / No | Premium $14.99/mo |
 | [Maple AI](https://maple.ai) | No (free account, 25 msgs/week) | Email, GitHub, Google, Apple or "Anonymous" | BTC | Not stated | No | End-to-end encrypted, stored encrypted | Not stated | No / No / No (open models) | Pro $20/mo |
 | [HuggingChat](https://huggingface.co/chat) | No (login required) | Hugging Face account (email) | Not stated | Not stated | No | Conversation history stored for you | Not stated | No / No / No (open models) | HF PRO $9/mo |
 
@@ -82,14 +82,14 @@ Venice remains the strongest of the services compared here when it comes to imag
 - Uncensored models include Venice Uncensored and abliterated models ([models](https://venice.ai/models)). TEE and end-to-end encrypted inference on Pro.
 
 ### NanoGPT
-- "No sign-up — chat and add balance without an email or account." ([privacy guide](https://nano-gpt.com/privacy-guide))
+- "No sign-up — chat and add balance without an email or account" ([privacy guide](https://nano-gpt.com/privacy-guide))
 - Accepts 29 cryptocurrencies including Monero ([FAQ](https://nano-gpt.com/faq/payment-methods-and-cryptocurrencies)). Uncensored models include GLM 5.3 Uncensored ([models](https://nano-gpt.com/models)).
 - "By default, we do NOT store prompt or conversation content on our servers." ([privacy policy](https://nano-gpt.com/legal/privacy-policy))
 
 ### PPQ.ai (PayPerQ)
-- "No email, name or phone number required." Pay per message from a balance you top up from $0.10. A credit ID is the account; a passkey, email, Google or GitHub login is optional. ([ppq.ai](https://ppq.ai/))
+- "A credit ID is all PayPerQ needs." You pay per message from a balance you top up from $0.10, and a passkey, email, Google or GitHub login is optional. ([ppq.ai](https://ppq.ai/))
 - Crypto includes Bitcoin, Lightning and Monero ([llms.txt](https://ppq.ai/llms.txt)). Uncensored models include Venice Uncensored ([models](https://ppq.ai/models)).
-- "We do not log prompts or responses when processing a request." With an email, Google or GitHub login, synced chats are stored on its servers without end-to-end encryption, so PPQ.ai can read them; with no login they stay in the browser, and with a passkey they are stored encrypted. Its enclave proxy is open source. ([privacy](https://ppq.ai/privacy))
+- "Processing a request creates no record of your prompt or of the model's response on our systems." With an email, Google or GitHub login, synced chats are stored on its servers without end-to-end encryption, so PPQ.ai can read them; with no login they stay in the browser, and with a passkey they are stored encrypted. Its enclave proxy is open source. ([privacy](https://ppq.ai/privacy))
 
 ### Duck.ai
 - Free with a daily limit, no account. Paid plans use a random subscription ID rather than an account. ([usage limits](https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits), [Pro FAQ](https://duckduckgo.com/pro))
