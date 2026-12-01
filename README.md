@@ -1,18 +1,18 @@
-# Private AI Chat Services Compared (October 2026)
+# Private AI Chat Services Compared (December 2026)
 
 Which AI chat services let you chat without an email, pay in Monero, use uncensored models, or connect over Tor? This compares nine privacy-focused services, using only what each service says on its own website. Every claim links to its source.
 
 > **Disclosure:** this list is maintained by [Obscurify.ai](https://obscurify.ai), one of the services compared. We've tried to be fair, including about where others are cheaper or stronger. Corrections with a source link are welcome as issues or pull requests.
 
-Last checked: **2026-10-22**; the Obscurify.ai and Venice AI rows and notes were rechecked on **2026-11-27**. "Not stated" means we couldn't find it on the service's own pages, not that the feature is missing.
+Last checked: **2026-12-01** (first checked 2026-10-22). "Not stated" means we couldn't find it on the service's own pages, not that the feature is missing.
 
 ## Quick answers
 
-- **Uncensored AI with no email:** NanoGPT and PPQ.ai work with no account at all, from a prepaid balance. Obscurify.ai uses a random 20-character account code (no email, phone or username) and has uncensored models on paid accounts ([pricing](https://obscurify.ai/pricing)). Venice AI has uncensored models; its free account uses email, OAuth or a crypto wallet.
+- **Uncensored AI with no email:** NanoGPT and PPQ.ai work with no account at all, from a prepaid balance. Obscurify.ai uses a random 20-character account code (no email, phone or username) and has uncensored models (which accounts open them: [pricing](https://obscurify.ai/pricing)). Venice AI has uncensored models; its free account uses email, OAuth or a crypto wallet.
 - **Pay with Monero:** NanoGPT, PPQ.ai and Obscurify.ai say they accept Monero (XMR).
 - **Tor onion service:** Obscurify.ai runs its own onion address. Proton has an official onion site for its services, and Lumo says it works over Tor with guest access. Brave Leo works in Brave's private windows with Tor.
 - **No account and no payment:** Duck.ai, Brave Leo (inside the Brave browser), Venice AI guest mode, Proton Lumo guest mode and Obscurify.ai guest chat.
-- **Verifiable encryption (TEE/E2EE):** Maple AI, Venice AI (Pro, on some models) and PPQ.ai (enclave) publish attestation-based designs. Obscurify.ai encrypts end to end into a TEE on its open TEE models, on any plan ([TEE models](https://obscurify.ai/tutorials/tee)).
+- **Verifiable encryption (TEE/E2EE):** Maple AI, Venice AI (Pro, on some models) and PPQ.ai (enclave) publish attestation-based designs. Obscurify.ai encrypts end to end into a TEE on its open TEE models ([TEE models](https://obscurify.ai/tutorials/tee)).
 
 ## Which AI chat services have an open guest mode?
 
@@ -26,11 +26,11 @@ Five of the services here let you chat without an account or a payment: Duck.ai,
 | [Proton Lumo](https://proton.me/lumo) | Guest chat | Not stated for guests; the free account has limited messages ([Lumo](https://proton.me/lumo)) | Yes, Proton says guests can connect through Tor |
 | [Venice AI](https://venice.ai) | "Try Venice without an account" ([sign-in](https://venice.ai/sign-in)) | Not stated for guests; a free account gets 10 text prompts a day ([pricing](https://venice.ai/pricing)) | Not stated |
 
-Guest modes rechecked on each service's own pages on 2026-11-10. On HuggingChat, "Start chatting" goes to the Hugging Face login.
+Guest modes rechecked on each service's own pages on 2026-12-01. On HuggingChat, "Start chatting" goes to the Hugging Face login.
 
 ## What are the best Venice AI alternatives?
 
-Venice AI is the best-known private AI service to offer uncensored models. It has [308 models](https://venice.ai/models) (for text, image, video and audio) and the Pro plan is [$18 a month](https://venice.ai/pricing) (both checked 2026-11-27). The best alternative to Venice AI depends on what you are trying to change.
+Venice AI is the best-known private AI service to offer uncensored models. It has [308 models](https://venice.ai/models) (for text, image, video and audio) and the Pro plan is [$18 a month](https://venice.ai/pricing) (both checked 2026-12-01). The best alternative to Venice AI depends on what you are trying to change.
 
 ### No email at sign-up
 
@@ -56,14 +56,14 @@ Venice remains the strongest of the services compared here when it comes to imag
 
 | Service | Chat with no account | Paid account requires | Crypto | Monero | Uncensored models | Prompt storage (their policy) | Onion | GPT / Claude / Gemini | Main paid plan |
 |---|---|---|---|---|---|---|---|---|---|
-| [Obscurify.ai](https://obscurify.ai) | Yes, guest (an open model it pays for, 30 msgs/hour) | Random 20-character account code only | BTC, Lightning, XMR (self-hosted BTCPay) | Yes | Yes, paid accounts | Not stored on its servers in a form it can read; zero-data-retention routes on models with the ZDR tag | Yes | Yes / Yes / Yes | Pay-as-you-go $0; plans on [pricing](https://obscurify.ai/pricing) |
+| [Obscurify.ai](https://obscurify.ai) | Yes, guest (an open model it pays for, 30 msgs/hour) | Random 20-character account code only | BTC, Lightning, XMR (self-hosted BTCPay); ETH, USDC, USDT | Yes | Yes ([pricing](https://obscurify.ai/pricing)) | Not stored on its servers in a form it can read; zero-data-retention routes on models with the ZDR tag | Yes | Yes / Yes / Yes | Pay-as-you-go $0; plans on [pricing](https://obscurify.ai/pricing) |
 | [Venice AI](https://venice.ai) | Yes, guest (limits not stated) | Email, OAuth, or crypto wallet without email | USD or USDC for credits; BTC (BTCPay) for yearly plans | Not stated | Yes | Not stored by Venice; history kept in browser | Not stated | Yes / Yes / Yes | Pro $18/mo ($180/yr) |
 | [NanoGPT](https://nano-gpt.com) | Yes, from a prepaid balance | Optional (email, Google, GitHub, passkey or sign-in token) | 29 coins | Yes | Yes | Not stored by default; history in browser | Not stated | Yes / Yes / Yes | $12/mo or pay-as-you-go |
-| [PPQ.ai](https://ppq.ai) | Yes, from a prepaid balance | Optional (email only) | BTC, Lightning, LTC, L-BTC, stablecoins | Yes | Yes | Prompts not stored; enclave proxy | Not stated | Yes / Yes / Yes | Pay-per-use |
-| [Duck.ai](https://duck.ai) | Yes (free models, daily limit) | No account (random subscription ID) | Not stated | Not stated | No | Not stored by default; history on device | Not stated | Yes / Yes / No | Plus $9.99/mo (bundle) |
+| [PPQ.ai](https://ppq.ai) | Yes, from a prepaid balance | Optional (a credit ID; add a passkey, email, Google or GitHub login to get back in) | BTC, Lightning, LTC, L-BTC, stablecoins | Yes | Yes | Not logged when processing; chats synced with an email or social login are readable by PPQ.ai; enclave proxy | Not stated | Yes / Yes / Yes | Pay-per-use |
+| [Duck.ai](https://duck.ai) | Yes (free models, daily limit) | No account (random subscription ID) | Not stated | Not stated | No | Not stored by default; optional Sync & Backup is end-to-end encrypted | Not stated | Yes / Yes / No | Plus $9.99/mo (bundle) |
 | [Proton Lumo](https://proton.me/lumo) | Yes, guest | Proton account (may ask CAPTCHA, email or phone check) | BTC | Not stated | No | No logs; history zero-access encrypted | Proton onion site | No / No / No | Plus $12.99/mo ($9.99 yearly) |
-| [Brave Leo](https://brave.com/leo/) | Yes, in Brave browser | Premium account with email (unlinkable tokens) | Not stated | Not stated | No | Not stored on Brave's servers | Use in Brave Tor windows | Yes / Yes / No | Premium $14.99/mo |
-| [Maple AI](https://trymaple.ai) | No (free account, 25 msgs/week) | Email, GitHub, Google, Apple or "Anonymous" | BTC | Not stated | No | End-to-end encrypted, stored encrypted | Not stated | No / No / No (open models) | Pro $20/mo |
+| [Brave Leo](https://brave.com/leo/) | Yes, in Brave browser | Premium account, only to verify access (unlinkable tokens) | Not stated | Not stated | No | Not stored on Brave's servers | Use in Brave Tor windows | No / Yes / No | Premium $14.99/mo |
+| [Maple AI](https://maple.ai) | No (free account, 25 msgs/week) | Email, GitHub, Google, Apple or "Anonymous" | BTC | Not stated | No | End-to-end encrypted, stored encrypted | Not stated | No / No / No (open models) | Pro $20/mo |
 | [HuggingChat](https://huggingface.co/chat) | No (login required) | Hugging Face account (email) | Not stated | Not stated | No | Conversation history stored for you | Not stated | No / No / No (open models) | HF PRO $9/mo |
 
 ## Notes by service
@@ -82,18 +82,18 @@ Venice remains the strongest of the services compared here when it comes to imag
 - Uncensored models include Venice Uncensored and abliterated models ([models](https://venice.ai/models)). TEE and end-to-end encrypted inference on Pro.
 
 ### NanoGPT
-- "No sign-up — NanoGPT works fully without an email or account." ([privacy guide](https://nano-gpt.com/privacy-guide))
+- "No sign-up — chat and add balance without an email or account." ([privacy guide](https://nano-gpt.com/privacy-guide))
 - Accepts 29 cryptocurrencies including Monero ([FAQ](https://nano-gpt.com/faq/payment-methods-and-cryptocurrencies)). Uncensored models include GLM 5.3 Uncensored ([models](https://nano-gpt.com/models)).
 - "By default, we do NOT store prompt or conversation content on our servers." ([privacy policy](https://nano-gpt.com/legal/privacy-policy))
 
 ### PPQ.ai (PayPerQ)
-- "No registration required. Pay-per-use. No subscriptions." Top up from 10 cents. ([ppq.ai](https://ppq.ai/))
-- Crypto includes Bitcoin, Lightning and Monero ([llms.txt](https://ppq.ai/llms.txt)). Uncensored models include Venice Uncensored ([pricing](https://ppq.ai/pricing)).
-- "We do not store any prompts that you submit." Its enclave proxy is open source. ([privacy](https://ppq.ai/privacy))
+- "No email, name or phone number required." Pay per message from a balance you top up from $0.10. A credit ID is the account; a passkey, email, Google or GitHub login is optional. ([ppq.ai](https://ppq.ai/))
+- Crypto includes Bitcoin, Lightning and Monero ([llms.txt](https://ppq.ai/llms.txt)). Uncensored models include Venice Uncensored ([models](https://ppq.ai/models)).
+- "We do not log prompts or responses when processing a request." With an email, Google or GitHub login, synced chats are stored on its servers without end-to-end encryption, so PPQ.ai can read them; with no login they stay in the browser, and with a passkey they are stored encrypted. Its enclave proxy is open source. ([privacy](https://ppq.ai/privacy))
 
 ### Duck.ai
 - Free with a daily limit, no account. Paid plans use a random subscription ID rather than an account. ([usage limits](https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits), [Pro FAQ](https://duckduckgo.com/pro))
-- "By default, Duck.ai does not record or store any of your chats." ([privacy](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy))
+- "By default, Duck.ai does not record or store any of your chats." With Sync & Backup on, chats are stored end-to-end encrypted. ([privacy](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy))
 
 ### Proton Lumo
 - Guest access works without logging in, including over Tor ([Lumo](https://proton.me/lumo)). Proton runs an official onion site ([Tor](https://proton.me/tor)).
@@ -104,7 +104,7 @@ Venice remains the strongest of the services compared here when it comes to imag
 - "We don't store or retain prompts, responses, context, or personal data on our servers." ([Brave privacy](https://brave.com/privacy/browser/))
 
 ### Maple AI
-- Requires an account. The free tier is 25 messages a week ([pricing](https://trymaple.ai/pricing)). The sign-up page offers an "Anonymous" option.
+- Requires an account. The free tier is 25 messages a week ([pricing](https://app.maple.ai/pricing)). The sign-up page offers an "Anonymous" option.
 - Chats are encrypted with a per-account key inside an AWS Nitro Enclave running open-source code ([proof](https://maple.ai/proof)).
 
 ### HuggingChat
@@ -112,4 +112,4 @@ Venice remains the strongest of the services compared here when it comes to imag
 
 ## How this was checked
 
-Each service's own website, help center, pricing and privacy pages were read on 2026-10-22 in a logged-out browser. Nothing was bought or signed up for. Third-party reviews weren't used. Services change quickly, so check the linked source before relying on a cell, and please open an issue if something is out of date.
+Each service's own website, help center, pricing and privacy pages were read on 2026-10-22 and again on 2026-12-01, in a logged-out browser. Nothing was bought or signed up for. Third-party reviews weren't used. Services change quickly, so check the linked source before relying on a cell, and please open an issue if something is out of date.
